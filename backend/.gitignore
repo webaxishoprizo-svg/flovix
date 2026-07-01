@@ -1,0 +1,5 @@
+node_modules/
+data/
+.env
+vertex-ai-service-account.json
+*.log

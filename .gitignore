@@ -1,0 +1,29 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Data / DB
+data/
+backend/data/
+
+# Backend Secrets
+backend/.env
+backend/vertex-ai-service-account.json
+backend/.next/
+
+# Frontend
+frontend/.env.local
+frontend/.next/
+frontend/out/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
